@@ -1,1 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Дубровской Вероники ИИ 12</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Моё портфолио</h1>
+    </header>
+
+    <main>
+        
+        <h2>Обо мне</h2>
+        <p>Я учусь на первом курсе.</p>
+
+        <h2>Мои навыки</h2>
+        <ul>
+            <li>Работаю со строками</li>
+            <li>Создаю окна и кнопки в Tkinter</li>
+            <li>Оформляю веб-страницы</li>
+        </ul>
+
+            <h2>Мои проекты</h2>
+            <p>Скоро здесь появятся мои работы!</p>
+            <a href="https://github.com/tyilok/dubrovskayaAI12-1course/tree/main">репозиторий на мой github</a>
+            <img src="https://avatars.mds.yandex.net/i?id=8e15b5ed961ad88e73e67f43f6ae9520b025fc25-4439117-images-thumbs&n=13">
+    </main>
+
+</body>
+
+</html>
